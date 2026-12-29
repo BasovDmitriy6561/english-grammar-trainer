@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passive Voice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="index.html" class="back-link">&larr; Back to Main Menu</a>
+            <button id="theme-toggle" class="theme-switch" aria-label="Toggle dark mode" title="Switch theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <span class="switch-thumb"></span>
+            </button>
+        </nav>
+
+        <header class="topic-header">
+            <h1>Passive Voice</h1>
+        </header>
+
+        <!-- STEP 1: THEORY & EXPLANATION -->
+        <section id="theory-section" class="card">
+            <h2>Rules &amp; Exercise Guidelines</h2>
+            <div class="theory-block">
+                <h3>1. Structure &amp; Verb Tenses:</h3>
+                <p>The Passive is formed with the appropriate tense of the verb <strong>to be + Past Participle (V3)</strong>.</p>
+                <ul>
+                    <li><strong>Present Simple:</strong> Cars <em>are repaired</em>.</li>
+                    <li><strong>Present Continuous:</strong> The car <em>is being repaired</em>.</li>
+                    <li><strong>Past Simple:</strong> The car <em>was repaired</em>.</li>
+                    <li><strong>Past Continuous:</strong> The car <em>was being repaired</em>.</li>
+                    <li><strong>Future Simple:</strong> The car <em>will be repaired</em>.</li>
+                    <li><strong>Present Perfect:</strong> The car <em>has been repaired</em>.</li>
+                    <li><strong>Past Perfect:</strong> The car <em>had been repaired</em>.</li>
+                    <li><strong>Modals:</strong> This car <em>must be repaired</em>. / It <em>may have been reported</em>.</li>
+                </ul>
+
+                <h3>2. When to Use the Passive:</h3>
+                <ul>
+                    <li>When the person who does the action (the agent) is <strong>unknown, unimportant, or obvious</strong> (e.g., <em>My car was stolen yesterday</em>).</li>
+                    <li>When the <strong>action is more important</strong> than the agent (news reports, processes, formal notices).</li>
+                    <li>To make statements more <strong>polite or formal</strong> (e.g., <em>My new suit has been burnt</em>).</li>
+                </ul>
+
+                <h3>3. "By" vs. "With" &amp; Special Rules:</h3>
+                <ul>
+                    <li>Use <strong>by + agent</strong> to say who or what did the action (e.g., <em>The telephone was invented <strong>by</strong> Bell</em>).</li>
+                    <li>Use <strong>with + instrument / material</strong> to say what tool or ingredient was used (e.g., <em>The window was broken <strong>with</strong> a hammer</em>).</li>
+                    <li>Verbs like <em>make, hear, see, help</em> are followed by a <strong>to-infinitive</strong> in the Passive (e.g., <em>I was made <strong>to apologise</strong></em>).</li>
+                </ul>
+            </div>
+
+            <div class="action-bar">
+                <button id="start-btn" class="btn primary-btn">Next: Start Exercises &rarr;</button>
+            </div>
+        </section>
+
+        <!-- STEP 2: EXERCISES -->
+        <section id="exercises-section" class="hidden">
+            <div id="exercises-container"></div>
+            <div class="action-bar">
+                <button id="submit-btn" class="btn success-btn">Finish &amp; Check Answers</button>
+            </div>
+        </section>
+
+        <!-- STEP 3: RESULTS -->
+        <section id="results-section" class="card hidden">
+            <h2>Practice Results</h2>
+            <p id="score-text" class="score-banner"></p>
+            <div id="answers-review"></div>
+            <div class="action-bar">
+                <button onclick="location.reload()" class="btn secondary-btn">Try Again</button>
+                <a href="index.html" class="btn primary-btn">Choose Another Topic</a>
+            </div>
+        </section>
+    </div>
+
+    <script>const CURRENT_TOPIC = "passive";</script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinitive / -ing form / Participles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="index.html" class="back-link">&larr; Back to Main Menu</a>
+            <button id="theme-toggle" class="theme-switch" aria-label="Toggle dark mode" title="Switch theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <span class="switch-thumb"></span>
+            </button>
+        </nav>
+
+        <header class="topic-header">
+            <h1>Infinitive / -ing form / Participles</h1>
+        </header>
+
+        <!-- STEP 1: THEORY & EXPLANATION -->
+        <section id="theory-section" class="card">
+            <h2>Rules &amp; Exercise Guidelines</h2>
+            <div class="theory-block">
+                <h3>1. The to-infinitive is used:</h3>
+                <ul>
+                    <li>To express purpose (e.g., <em>She went out <strong>to buy</strong> some milk</em>).</li>
+                    <li>After certain verbs: <em>advise, agree, decide, expect, hope, promise, refuse, want, would like/love</em>.</li>
+                    <li>After <em>too / enough</em> constructions (e.g., <em>too short <strong>to reach</strong></em>).</li>
+                </ul>
+
+                <h3>2. The bare infinitive (without "to") is used:</h3>
+                <ul>
+                    <li>After modal verbs (<em>must, can, should, will</em>).</li>
+                    <li>After <em>had better / would rather</em>.</li>
+                    <li>After <em>make / let + object</em> in the active voice (e.g., <em>The teacher made him <strong>write</strong> it again</em>).</li>
+                </ul>
+
+                <h3>3. The -ing form (Gerund) is used:</h3>
+                <ul>
+                    <li>After prepositions and expressions like <em>it's no use, what's the use of, can't stand, look forward to</em>.</li>
+                    <li>After verbs: <em>admit, avoid, deny, enjoy, mind, suggest, finish, risk</em>.</li>
+                    <li>After <em>go</em> for physical activities (e.g., <em>go swimming</em>).</li>
+                </ul>
+
+                <h3>4. Change in Meaning &amp; Participles:</h3>
+                <ul>
+                    <li><strong>Remember / Forget:</strong> + <em>to-inf</em> (not forget a duty) vs. + <em>-ing</em> (recall a past event).</li>
+                    <li><strong>Stop:</strong> + <em>to-inf</em> (pause briefly to do sth) vs. + <em>-ing</em> (finish/quit).</li>
+                    <li><strong>Participles:</strong> <em>-ing</em> describes what something is (<em>boring film</em>); <em>-ed</em> describes how someone feels (<em>bored student</em>).</li>
+                </ul>
+            </div>
+
+            <div class="action-bar">
+                <button id="start-btn" class="btn primary-btn">Next: Start Exercises &rarr;</button>
+            </div>
+        </section>
+
+        <!-- STEP 2: EXERCISES -->
+        <section id="exercises-section" class="hidden">
+            <div id="exercises-container"></div>
+            <div class="action-bar">
+                <button id="submit-btn" class="btn success-btn">Finish &amp; Check Answers</button>
+            </div>
+        </section>
+
+        <!-- STEP 3: RESULTS -->
+        <section id="results-section" class="card hidden">
+            <h2>Practice Results</h2>
+            <p id="score-text" class="score-banner"></p>
+            <div id="answers-review"></div>
+            <div class="action-bar">
+                <button onclick="location.reload()" class="btn secondary-btn">Try Again</button>
+                <a href="index.html" class="btn primary-btn">Choose Another Topic</a>
+            </div>
+        </section>
+    </div>
+
+    <script>const CURRENT_TOPIC = "infinitive";</script>
+    <script src="script.js"></script>
+</body>
+</html>

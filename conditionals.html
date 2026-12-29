@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditionals - Wishes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="index.html" class="back-link">&larr; Back to Main Menu</a>
+            <button id="theme-toggle" class="theme-switch" aria-label="Toggle dark mode" title="Switch theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <span class="switch-thumb"></span>
+            </button>
+        </nav>
+
+        <header class="topic-header">
+            <h1>Conditionals - Wishes</h1>
+        </header>
+
+        <!-- STEP 1: THEORY & EXPLANATION -->
+        <section id="theory-section" class="card">
+            <h2>Rules &amp; Exercise Guidelines</h2>
+            <div class="theory-block">
+                <h3>1. Types of Conditionals:</h3>
+                <ul>
+                    <li><strong>Type 0 (General truth):</strong> If + Present Simple &rarr; Present Simple (<em>If you heat ice, it melts</em>).</li>
+                    <li><strong>Type 1 (Real present/future):</strong> If + Present Simple &rarr; will + bare infinitive (<em>If he studies, he will pass</em>).</li>
+                    <li><strong>Type 2 (Unreal present/future):</strong> If + Past Simple &rarr; would + bare infinitive (<em>If I had money, I would buy a car</em>).</li>
+                    <li><strong>Type 3 (Unreal past):</strong> If + Past Perfect &rarr; would have + Past Participle (<em>If she had left earlier, she wouldn't have missed the bus</em>).</li>
+                </ul>
+
+                <h3>2. Important Notes:</h3>
+                <ul>
+                    <li>We never use <em>will / would</em> directly inside the <strong>if-clause</strong>.</li>
+                    <li><strong>Unless</strong> means <em>if not</em> (e.g., <em>Unless you hurry, you'll be late</em>).</li>
+                    <li>In Type 2, <strong>were</strong> is often used instead of <em>was</em> for all persons (<em>If I were you...</em>).</li>
+                </ul>
+
+                <h3>3. Wishes (I wish / If only):</h3>
+                <ul>
+                    <li><strong>Wish about the present:</strong> + Past Simple (<em>I wish I knew the answer</em>).</li>
+                    <li><strong>Regret about the past:</strong> + Past Perfect (<em>I wish I hadn't spoken so rudely</em>).</li>
+                    <li><strong>Wish for a future change / annoyance:</strong> + subject + would + bare infinitive (<em>I wish it would stop raining</em>).</li>
+                </ul>
+            </div>
+
+            <div class="action-bar">
+                <button id="start-btn" class="btn primary-btn">Next: Start Exercises &rarr;</button>
+            </div>
+        </section>
+
+        <!-- STEP 2: EXERCISES -->
+        <section id="exercises-section" class="hidden">
+            <div id="exercises-container"></div>
+            <div class="action-bar">
+                <button id="submit-btn" class="btn success-btn">Finish &amp; Check Answers</button>
+            </div>
+        </section>
+
+        <!-- STEP 3: RESULTS -->
+        <section id="results-section" class="card hidden">
+            <h2>Practice Results</h2>
+            <p id="score-text" class="score-banner"></p>
+            <div id="answers-review"></div>
+            <div class="action-bar">
+                <button onclick="location.reload()" class="btn secondary-btn">Try Again</button>
+                <a href="index.html" class="btn primary-btn">Choose Another Topic</a>
+            </div>
+        </section>
+    </div>
+
+    <script>const CURRENT_TOPIC = "conditionals";</script>
+    <script src="script.js"></script>
+</body>
+</html>

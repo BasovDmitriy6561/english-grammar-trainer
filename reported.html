@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reported Speech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="index.html" class="back-link">&larr; Back to Main Menu</a>
+            <button id="theme-toggle" class="theme-switch" aria-label="Toggle dark mode" title="Switch theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <span class="switch-thumb"></span>
+            </button>
+        </nav>
+
+        <header class="topic-header">
+            <h1>Reported Speech</h1>
+        </header>
+
+        <!-- STEP 1: THEORY & EXPLANATION -->
+        <section id="theory-section" class="card">
+            <h2>Rules &amp; Exercise Guidelines</h2>
+            <div class="theory-block">
+                <h3>1. Say vs. Tell:</h3>
+                <ul>
+                    <li><strong>Tell</strong> is always followed by a personal object (e.g., <em>She <strong>told me</strong> that she couldn't drive</em>).</li>
+                    <li><strong>Say</strong> is used with or without a personal object; with a personal object it requires <strong>to</strong> (e.g., <em>She <strong>said to me</strong> that she couldn't drive</em>).</li>
+                </ul>
+
+                <h3>2. Tense Changes (When the reporting verb is in the past):</h3>
+                <ul>
+                    <li><strong>Present Simple &rarr; Past Simple:</strong> <em>"I like walking." &rarr; She said (that) she <strong>liked</strong> walking.</em></li>
+                    <li><strong>Present Continuous &rarr; Past Continuous:</strong> <em>"He is watching TV." &rarr; She said he <strong>was watching</strong> TV.</em></li>
+                    <li><strong>Present Perfect &rarr; Past Perfect:</strong> <em>"He has left." &rarr; She said he <strong>had left</strong>.</em></li>
+                    <li><strong>Past Simple &rarr; Past Perfect (or stays Past Simple):</strong> <em>"He left." &rarr; She said he <strong>had left</strong>.</em></li>
+                    <li><strong>Future (will) &rarr; Conditional (would):</strong> <em>"I'll be back." &rarr; She said she <strong>would be</strong> back.</em></li>
+                    <li><strong>Modals:</strong> <em>can &rarr; could</em>, <em>may &rarr; might</em>, <em>must &rarr; must / had to</em>.</li>
+                </ul>
+
+                <h3>3. Reported Questions, Commands &amp; Introductory Verbs:</h3>
+                <ul>
+                    <li><strong>Questions:</strong> Use affirmative word order and omit the question mark. Use <strong>if / whether</strong> for Yes/No questions, or the <strong>wh-word</strong> for special questions.</li>
+                    <li><strong>Commands / Requests:</strong> Use <em>advise, ask, order, tell + object + (not) to-infinitive</em> (e.g., <em>He told me <strong>not to lie</strong> to him</em>).</li>
+                    <li><strong>Introductory Verbs:</strong> <em>agree / offer / promise / refuse / threaten + <strong>to-infinitive</strong></em>; <em>admit / deny / apologise for / suggest + <strong>-ing form</strong></em>.</li>
+                </ul>
+            </div>
+
+            <div class="action-bar">
+                <button id="start-btn" class="btn primary-btn">Next: Start Exercises &rarr;</button>
+            </div>
+        </section>
+
+        <!-- STEP 2: EXERCISES -->
+        <section id="exercises-section" class="hidden">
+            <div id="exercises-container"></div>
+            <div class="action-bar">
+                <button id="submit-btn" class="btn success-btn">Finish &amp; Check Answers</button>
+            </div>
+        </section>
+
+        <!-- STEP 3: RESULTS -->
+        <section id="results-section" class="card hidden">
+            <h2>Practice Results</h2>
+            <p id="score-text" class="score-banner"></p>
+            <div id="answers-review"></div>
+            <div class="action-bar">
+                <button onclick="location.reload()" class="btn secondary-btn">Try Again</button>
+                <a href="index.html" class="btn primary-btn">Choose Another Topic</a>
+            </div>
+        </section>
+    </div>
+
+    <script>const CURRENT_TOPIC = "reported";</script>
+    <script src="script.js"></script>
+</body>
+</html>

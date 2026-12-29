@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Causative Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="index.html" class="back-link">&larr; Back to Main Menu</a>
+            <button id="theme-toggle" class="theme-switch" aria-label="Toggle dark mode" title="Switch theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                <span class="switch-thumb"></span>
+            </button>
+        </nav>
+
+        <header class="topic-header">
+            <h1>Causative Form</h1>
+        </header>
+
+        <!-- STEP 1: THEORY & EXPLANATION -->
+        <section id="theory-section" class="card">
+            <h2>Rules &amp; Exercise Guidelines</h2>
+            <div class="theory-block">
+                <h3>1. Structure &amp; Meaning:</h3>
+                <p>We use <strong>have + object + Past Participle (V3)</strong> to say that we arrange for someone else (a professional) to do something for us.</p>
+                <ul>
+                    <li><em>Ann cut her hair.</em> (She did it herself.)</li>
+                    <li><em>Ann <strong>had her hair cut</strong>.</em> (The hairdresser did it for her.)</li>
+                </ul>
+
+                <h3>2. Verb Tenses in the Causative:</h3>
+                <ul>
+                    <li><strong>Present Simple:</strong> She <em>has</em> her car serviced twice a year.</li>
+                    <li><strong>Present Continuous:</strong> She <em>is having</em> her car serviced now.</li>
+                    <li><strong>Past Simple:</strong> She <em>had</em> her car serviced yesterday.</li>
+                    <li><strong>Future Simple:</strong> She <em>will have</em> her car serviced tomorrow.</li>
+                    <li><strong>Present Perfect:</strong> She <em>has had</em> her car serviced recently.</li>
+                    <li><strong>Modal Verbs:</strong> She <em>must have</em> her car serviced.</li>
+                </ul>
+
+                <h3>3. Questions, Negations &amp; "Get":</h3>
+                <ul>
+                    <li>Negations and questions are formed with <em>do/does/did</em> in Simple tenses (e.g., <em>Did you have your house painted?</em>).</li>
+                    <li><strong>Get</strong> can replace <em>have</em> in informal conversation (e.g., <em>I must get my watch repaired</em>).</li>
+                </ul>
+            </div>
+
+            <div class="action-bar">
+                <button id="start-btn" class="btn primary-btn">Next: Start Exercises &rarr;</button>
+            </div>
+        </section>
+
+        <!-- STEP 2: EXERCISES -->
+        <section id="exercises-section" class="hidden">
+            <div id="exercises-container"></div>
+            <div class="action-bar">
+                <button id="submit-btn" class="btn success-btn">Finish &amp; Check Answers</button>
+            </div>
+        </section>
+
+        <!-- STEP 3: RESULTS -->
+        <section id="results-section" class="card hidden">
+            <h2>Practice Results</h2>
+            <p id="score-text" class="score-banner"></p>
+            <div id="answers-review"></div>
+            <div class="action-bar">
+                <button onclick="location.reload()" class="btn secondary-btn">Try Again</button>
+                <a href="index.html" class="btn primary-btn">Choose Another Topic</a>
+            </div>
+        </section>
+    </div>
+
+    <script>const CURRENT_TOPIC = "causative";</script>
+    <script src="script.js"></script>
+</body>
+</html>
